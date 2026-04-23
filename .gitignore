@@ -1,2 +1,18 @@
 node_modules/
 .next/
+
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+
+# System
+.DS_Store
